@@ -1,0 +1,10 @@
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/app/target/debug/build/tamagotchi/ce649cf297646048/out/tamagotchi-ce649cf297646048.d: /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/lib.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/message.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/status.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/tamagotchi.rs
+
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/app/target/debug/build/tamagotchi/ce649cf297646048/out/libtamagotchi-ce649cf297646048.rlib: /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/lib.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/message.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/status.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/tamagotchi.rs
+
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/app/target/debug/build/tamagotchi/ce649cf297646048/out/libtamagotchi-ce649cf297646048.rmeta: /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/lib.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/message.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/status.rs /home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/tamagotchi.rs
+
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/lib.rs:
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/message.rs:
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/status.rs:
+/home/monster/vault-26/places/software-engenieer/projects/tamagotchi/code/tamagotchi/src/tamagotchi.rs:
